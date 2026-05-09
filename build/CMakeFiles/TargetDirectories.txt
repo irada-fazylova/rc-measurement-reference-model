@@ -1,0 +1,3 @@
+/Users/mbpro/order for github projects/rc-measurement-reference-model/build/CMakeFiles/rc_simulation.dir
+/Users/mbpro/order for github projects/rc-measurement-reference-model/build/CMakeFiles/edit_cache.dir
+/Users/mbpro/order for github projects/rc-measurement-reference-model/build/CMakeFiles/rebuild_cache.dir
