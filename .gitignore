@@ -1,0 +1,17 @@
+# Build files
+build/
+cmake-build-*/
+*.o
+*.out
+*.exe
+rc_simulation
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
