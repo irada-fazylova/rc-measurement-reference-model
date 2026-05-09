@@ -242,7 +242,7 @@ Purpose:
 - observe measurement noise
   
 Example generated plot:
-![RC Charging Curve and ADC Samples Plot](image-2.png)
+![RC Charging Curve and ADC Samples Plot](images/adc-samples-plot.png)
 
 ---
 
@@ -261,8 +261,8 @@ Purpose:
 - visualize estimation errors
 
 Example generated plot:
-![RC Time Constant Estimation Plot](image-3.png)
-![RC Time Constant Estimation zoomed Plot](image-4.png)
+![RC Time Constant Estimation Plot](images/tau-comparison-plot.png)
+![RC Time Constant Estimation zoomed Plot](images/tau-comparison-zoomed-plot.png)
 
 # Error Handling
 
